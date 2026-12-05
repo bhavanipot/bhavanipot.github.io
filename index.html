@@ -239,6 +239,51 @@
   z-index: -1;
   border-radius: 8px;
 }
+
+/* Skills list */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(140px, 220px));
+  gap: 6px 20px;
+  list-style: none;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+.skills li {
+  margin-bottom: 0;
+}
+.skills li::before {
+  content: '▹';
+  color: var(--accent);
+  margin-right: 8px;
+}
+
+/* Project badges and tech tags */
+.badge {
+  display: inline-block;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  color: var(--accent);
+  background: var(--highlight);
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin: 4px 0 8px;
+}
+.tech {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 16px;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  color: var(--accent);
+}
+.tech li {
+  margin-bottom: 0;
+}
+
     .experience-container {
   display: flex;
   gap: 40px;
@@ -325,7 +370,7 @@
     <a href="#projects">02. Projects</a>
     <a href="#experience">03. Experience</a>
     <a href="#contact">04. Contact</a>
-    <a class="resume-btn" href="/resume1.pdf" download>Resume</a>
+    <a class="resume-btn" href="/BhavaniPotdar_Resume.pdf" download>Resume</a>
   </div>
 </nav>
 
@@ -342,6 +387,7 @@
 </h3>
   <p style="max-width: 540px; font-size: 1.15rem; color: var(--slate); line-height: 1.6;">
 Computer Engineering @ University of Waterloo. From building full-stack applications to applying machine learning and AI systems, I enjoy exploring how computer science can create meaningful impact. I’m always eager to learn, collaborate, and take on new challenges.  </p>
+  <p style="margin-top: 18px; font-family: 'Fira Code', monospace; font-size: 0.9rem; color: var(--accent);">▹ Currently: ML Engineer Intern @ The Globe and Mail</p>
 </section>
 
  <section id="about">
@@ -352,6 +398,16 @@ Computer Engineering @ University of Waterloo. From building full-stack applicat
       <p>I’m a Computer Engineering student at the University of Waterloo who loves building meaningful technology. Whether it’s machine learning algorithms, AI applications, or embedded systems, I’m drawn to elegant solutions for real-world problems. My work spans full-stack web apps, RAG pipelines, hardware interfaces, and AI-driven applications.</p>
       <p>Outside of academics, I’m constantly experimenting—building tools like Pennywise, PlateCheck and Podcastify, or diving deep into microcontroller projects like the Text-to-Braille Conversion System. I value clarity, creativity, and human-centered design in everything I build.</p>
       <p>Currently, I’m focused on contributing to impactful software projects and preparing for future research in AI systems and RAG applications. I'm also actively seeking new opportunities to learn and grow through internships, hackathons, and collaborative work.</p>
+      <ul class="skills">
+        <li>Python, C++ &amp; C</li>
+        <li>TypeScript, Java &amp; Go</li>
+        <li>PyTorch &amp; TensorFlow</li>
+        <li>LangChain &amp; LlamaIndex</li>
+        <li>AWS</li>
+        <li>Databricks &amp; Snowflake</li>
+        <li>React, Flask &amp; Django</li>
+        <li>Pinecone &amp; ChromaDB</li>
+      </ul>
     </div>
     <div class="about-img">
       <img src="./bhavani.jpg" alt="Bhavani Potdar">
@@ -370,10 +426,22 @@ Computer Engineering @ University of Waterloo. From building full-stack applicat
     <div style="border: 1px solid var(--accent); padding: 20px; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
       <div style="display: flex; justify-content: space-between; align-items: center;">
         <i class="fas fa-folder" style="font-size: 1.5rem; color: var(--accent);"></i>
+        <a href="https://github.com/bhavanipot/cpp-neural-network-framework" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+      <h3 style="font-size: 1.2rem; margin-top: 10px;">C++ Neural Network Framework</h3>
+      <span class="badge">In progress</span>
+      <p style="font-size: 0.95rem;">A small deep learning framework built from scratch in C++ to understand what happens under the hood of libraries like PyTorch, including tensors, layers, backpropagation, and training loops. I plan to extend the framework toward medical research applications.</p>
+      <ul class="tech"><li>C++</li><li>Deep Learning</li><li>Backpropagation</li></ul>
+    </div>
+    <div style="border: 1px solid var(--accent); padding: 20px; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <i class="fas fa-folder" style="font-size: 1.5rem; color: var(--accent);"></i>
         <a href="https://github.com/emily27yee/WiE-hackathon" target="_blank"><i class="fab fa-github"></i></a>
       </div>
       <h3 style="font-size: 1.2rem; margin-top: 10px;">PlateCheck</h3>
+      <span class="badge">🏆 1st Place · UW WiE Hackathon</span>
       <p style="font-size: 0.95rem;">PlateCheck, the winner of the Women in Engineering (WIE) hackathon, is a personalized nutritional app aimed at addressing nutrition gaps and promoting women’s overall health. The application allows users to upload a photo of their food, which is analyzed through APIs to identify its nutritional content and provide tailored recommendations. The app’s algorithm, developed in Python, calculates a nutritional score based on the identified food items to offer these personalized recommendations. The user-friendly interface, built in React and modelled using Figma, allows for easy interaction with the platform, where users can access personalized insights and track their nutritional progress.</p>
+      <ul class="tech"><li>Python</li><li>Computer Vision</li><li>React</li><li>Figma</li></ul>
     </div>
     <div style="border: 1px solid var(--accent); padding: 20px; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
       <div style="display: flex; justify-content: space-between; align-items: center;">
@@ -382,13 +450,16 @@ Computer Engineering @ University of Waterloo. From building full-stack applicat
       </div>
       <h3 style="font-size: 1.2rem; margin-top: 10px;">Podcastify</h3>
       <p style="font-size: 0.95rem;">Podcastify is a full-stack web application that transforms text input, such as textbooks (PDF/DOCX), into engaging audio podcasts using natural language processing (NLP) and AI-driven summarization. Built with Python, Flask, Vue.js, and JavaScript, the platform employs SpaCy, NLTK, and Heapq for content extraction and summarization. The concise summaries are then converted into natural-sounding audio using the Speechify API, enhancing accessibility and user engagement. Additionally, Podcastify features an intelligent VoiceFlow-powered chatbot, which learns from input files and provides insightful, context-aware responses to student queries. The application’s dynamic frontend supports file uploads, real-time feedback, and efficient routing, while the scalable Flask backend manages file processing, audio generation, and secures API interactions.</p>
+      <ul class="tech"><li>Python</li><li>Flask</li><li>Vue.js</li><li>SpaCy</li><li>NLTK</li></ul>
     </div>
     <div style="border: 1px solid var(--accent); padding: 20px; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
       <div style="display: flex; justify-content: space-between; align-items: center;">
         <i class="fas fa-folder" style="font-size: 1.5rem; color: var(--accent);"></i>
       </div>
       <h3 style="font-size: 1.2rem; margin-top: 10px;">Hypothyroidism Diagnosis</h3>
+      <span class="badge">🥈 Silver · Calgary Youth Science Fair</span>
       <p style="font-size: 0.95rem;">Developed a machine learning model to assist in the early detection of hypothyroidism. Using a dataset containing key clinical identifiers, engineered features and trained a decision tree classifier to identify patterns indicative of the condition. The model was evaluated for accuracy, precision, and recall to ensure reliable classification, with an accuracy of 97.5%. Through this work, I aimed to demonstrate how machine learning can enhance diagnostic precision and support healthcare professionals in identifying hypothyroidism efficiently. This project earned me the University of Calgary's Women Award for Outstanding Academic Achievement and a Silver Medal at the Calgary Youth Science Fair.</p>
+      <ul class="tech"><li>Python</li><li>Scikit-learn</li><li>Decision Trees</li></ul>
     </div>
     <div style="border: 1px solid var(--accent); padding: 20px; border-radius: 8px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05);">
       <div style="display: flex; justify-content: space-between; align-items: center;">
@@ -397,6 +468,7 @@ Computer Engineering @ University of Waterloo. From building full-stack applicat
       </div>
       <h3 style="font-size: 1.2rem; margin-top: 10px;">Text-to-Braille Conversion System</h3>
       <p style="font-size: 0.95rem;">Developed a Braille-to-Text Conversion System using an STM32 Nucleo64 board (STM32F401RE) to create an accessible solution for visually impaired individuals. The system processes Braille input and converts it into corresponding text, displayed dynamically through LEDs (representing Braille dots). This was implemented the system using C++, and included SPI communication to ensure smooth interaction between the two microcontroller components.</p>
+      <ul class="tech"><li>C++</li><li>STM32</li><li>SPI</li><li>Embedded</li></ul>
     </div>
   </div>
 </section>
@@ -406,23 +478,32 @@ Computer Engineering @ University of Waterloo. From building full-stack applicat
   <h2 class="section-heading">Where I've Worked</h2>
   <div class="experience-container">
     <div class="experience-tabs">
-      <button class="tab-btn active" data-target="EdgeAI Innovations">EdgeAI Innovations</button>
+      <button class="tab-btn active" data-target="globe">The Globe and Mail</button>
+      <button class="tab-btn" data-target="deloitte">Deloitte</button>
+      <button class="tab-btn" data-target="EdgeAI Innovations">EdgeAI Innovations</button>
       <button class="tab-btn" data-target="Materna">Materna</button>
       <button class="tab-btn" data-target="hackergal">Hackergal Canada</button>
       <button class="tab-btn" data-target="junior">Junior Academy – NYAS</button>
       <button class="tab-btn" data-target="upenn">AFS & UPenn</button>
     </div>
     <div class="experience-content">
+      <div class="tab-content active" id="globe">
+        <h3>Machine Learning Engineer Intern <span class="company">@ The Globe and Mail</span></h3>
+        <p>Working on the Data Science team with data scientists, ML engineers, and solution architects to develop machine learning and agentic AI solutions for editorial and reader-facing data products.</p>
+      </div>
+      <div class="tab-content" id="deloitte">
+        <h3>Software Engineer Intern <span class="company">@ Deloitte</span></h3>
+        <p>Designed and implemented multi-agent AI systems for end-to-end enterprise workflows, building agent orchestration logic, tool-calling interfaces, and communication patterns. Built autonomous LLM-powered research agents in Copilot Studio and Power Automate over enterprise datasets, identifying cost-reduction opportunities of up to 30%. Developed a React and Python prototype to demonstrate agent-driven workflows, and benchmarked GenAI toolchains across enterprise use cases to guide tool adoption.</p>
+      </div>
       <div class="tab-content" id="EdgeAI Innovations">
         <h3>Gen AI Scientist Co-op <span class="company">@ EdgeAI Innovations</span></h3>
         <p>Engineered advanced Retrieval-Augmented Generation (RAG) pipelines using the Moorcheh semantic search engine and API for document retrieval tasks. Benchmarked Moorcheh’s performance against leading vector databases, evaluating metrics such as latency, embedding quality, and retrieval accuracy across diverse datasets. Contributed to open-source RAG integrations, including LangChain and LlamaIndex, and created public examples to improve the accessibility and community adoption of Moorcheh’s platform. Designed and executed several experiments to evaluate Moorcheh’s potential in varied GenAI/LLM workflows to guide product development and documentation.</p>
       </div>
-      <div class="experience-content">
       <div class="tab-content" id="Materna">
         <h3>Backend Intern <span class="company">@ Materna</span></h3>
         <p>Contributing to the development of backend infrastructure for maternal wellness tools, including authentication, postpartum features, and personalized symptom logic. Applying machine learning to support intelligent symptom tracking and tailored maternal health recommendations.</p>
       </div>
-      <div class="tab-content active" id="hackergal">
+      <div class="tab-content" id="hackergal">
         <h3>Student Ambassador <span class="company">@ Hackergal Canada</span></h3>
         <p>Organized, promoted and presented at initiatives like nation-wide hackathons and webinars that worked to inspire girls to explore computer science and technology. Developed coding tutorials and projects featured on the Hackergal hub and included with the Hackergal curriculum accessed by girls across Canada.</p>
       </div>
@@ -519,6 +600,5 @@ const words = ["Innovator", "Learner", "Problem Solver", "Explorer"];
   document.addEventListener("DOMContentLoaded", type);
     
 </script>
-<!-- Particles and animation JS remains unchanged -->
 </body>
 </html>
